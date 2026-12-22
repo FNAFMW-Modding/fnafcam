@@ -3,10 +3,11 @@
   "fnafcam.configuration.style": "Drehstil",
   "fnafcam.configuration.deadzone": "Deadzone",
   "fnafcam.configuration.edge": "Rand (cubic)",
-  "fnafcam.configuration.maxAngle": "Max. Winkel (smooth)",
+  "fnafcam.configuration.maxAngle": "Max. Winkel (smooth/classic)",
   "fnafcam.configuration.nudgeAngle": "Leichtwinkel (cubic)",
   "fnafcam.configuration.speed": "Tempo",
   "fnafcam.configuration.swipeDown": "Swipe nach unten",
   "fnafcam.configuration.debugZones": "Debug Zonen (zuerst cam modus aktivieren)",
-  "fnafcam.configuration.hideCrosshair": "Fadenkreuz ausblenden"
+  "fnafcam.configuration.hideCrosshair": "Fadenkreuz ausblenden",
+  "fnafcam.configuration.scrollSpeed": "Scroll-Tempo (classic)"
 }
