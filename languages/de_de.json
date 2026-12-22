@@ -2,7 +2,7 @@
   "key.fnafcam.toggledebug": "FnafCam umschalten",
   "fnafcam.configuration.style": "Drehstil",
   "fnafcam.configuration.deadzone": "Deadzone",
-  "fnafcam.configuration.edge": "Rand (cubic)",
+  "fnafcam.configuration.edge": "Rand (cubic/classic)",
   "fnafcam.configuration.maxAngle": "Max. Winkel (smooth/classic)",
   "fnafcam.configuration.nudgeAngle": "Leichtwinkel (cubic)",
   "fnafcam.configuration.speed": "Tempo",
