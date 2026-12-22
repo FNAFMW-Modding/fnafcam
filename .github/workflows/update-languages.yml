@@ -1,0 +1,30 @@
+name: Update Language Files
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'languages/**'
+
+permissions:
+  contents: write
+
+jobs:
+  pack-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo auschecken
+        uses: actions/checkout@v4
+
+      - name: Languages zippen
+        run: |
+          cd languages
+          zip -r ../languages.zip .
+
+      - name: In Release hochladen (überschreibt alte ZIP)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: language-files
+          name: Language Files
+          prerelease: true
+          files: languages.zip
