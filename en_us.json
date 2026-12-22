@@ -1,0 +1,11 @@
+{
+  "key.fnafcam.toggledebug": "Toggle FnafCam",
+  "fnafcam.configuration.style": "Turn style",
+  "fnafcam.configuration.deadzone": "Deadzone",
+  "fnafcam.configuration.edge": "Edge (cubic)",
+  "fnafcam.configuration.maxAngle": "Max angle (smooth)",
+  "fnafcam.configuration.nudgeAngle": "Nudge angle (cubic)",
+  "fnafcam.configuration.speed": "Speed",
+  "fnafcam.configuration.swipeDown": "Swipe down",
+  "fnafcam.configuration.debugZones": "Debug zones"
+}
