@@ -7,5 +7,5 @@
   "fnafcam.configuration.nudgeAngle": "Nudge angle (cubic)",
   "fnafcam.configuration.speed": "Speed",
   "fnafcam.configuration.swipeDown": "Swipe down",
-  "fnafcam.configuration.debugZones": "Debug zones"
+  "fnafcam.configuration.debugZones": "Debug zones (enable Cam mode first)"
 }
