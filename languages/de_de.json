@@ -7,5 +7,6 @@
   "fnafcam.configuration.nudgeAngle": "Leichtwinkel (cubic)",
   "fnafcam.configuration.speed": "Tempo",
   "fnafcam.configuration.swipeDown": "Swipe nach unten",
-  "fnafcam.configuration.debugZones": "Debug Zonen (zuerst cam modus aktivieren)"
+  "fnafcam.configuration.debugZones": "Debug Zonen (zuerst cam modus aktivieren)",
+  "fnafcam.configuration.hideCrosshair": "Fadenkreuz ausblenden"
 }
