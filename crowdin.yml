@@ -1,0 +1,5 @@
+files:
+  - source: /languages/en_us.json
+    dest: /fnafcam/en_us.json
+    translation: /languages/%locale_with_underscore%.json
+    
