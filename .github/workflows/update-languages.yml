@@ -20,15 +20,15 @@ jobs:
     if: github.event_name != 'pull_request' || github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
-      - name: Repo auschecken
+      - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Languages zippen
+      - name: Zip language files
         run: |
           cd languages
-          zip -r ../languages.zip .
+          zip -r "$GITHUB_WORKSPACE/languages.zip" .
 
-      - name: In Release hochladen (überschreibt alte ZIP)
+      - name: Upload language files to release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: language-files
