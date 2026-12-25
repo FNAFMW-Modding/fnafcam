@@ -13,7 +13,7 @@
   "fnafcam.configuration.scrollSpeed": "Scroll speed (classic)",
   "fnafcam.configuration.swipeDown": "Swipe down",
   "fnafcam.configuration.swipeAction": "Swipe action",
-  "fnafcam.configuration.debugZones": "Debug zones",
+  "fnafcam.configuration.debugZones": "Debug zones (enable cam mode first)",
   "fnafcam.configuration.hideCrosshair": "Hide crosshair",
   "fnafcam.configuration.monitorItems": "Monitor items",
   "fnafcam.configuration.maskItems": "Mask items",
