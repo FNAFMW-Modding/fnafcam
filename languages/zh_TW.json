@@ -9,7 +9,7 @@
   "fnafcam.configuration.edge": "Edge (cubic/classic)",
   "fnafcam.configuration.maxAngle": "Max angle (smooth/classic)",
   "fnafcam.configuration.nudgeAngle": "Nudge angle (cubic)",
-  "fnafcam.configuration.speed": "Turn smoothing speed",
+  "fnafcam.configuration.speed": "Turn speed",
   "fnafcam.configuration.scrollSpeed": "Scroll speed (classic)",
   "fnafcam.configuration.swipeDown": "Swipe down",
   "fnafcam.configuration.swipeAction": "Swipe action",
